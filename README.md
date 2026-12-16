@@ -4,9 +4,7 @@
 
 jKanban allow you to create and manage Kanban Board in your project!
 
-Please try out the live [demo][1]!
-
-[1]: http://www.riccardotartaglia.it/jkanban/
+See the [example source](example/index.html) in this repository.
 
 ## Install
 Clone the repo and use the javascript and the css files in the `dist` folder.
